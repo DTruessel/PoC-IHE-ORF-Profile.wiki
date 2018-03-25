@@ -1,0 +1,1 @@
+This project is an Proof of Concept for IHE Order & Referral by Form (ORF). ORF is an Supplement of IHE IT Infrastructure Technical Framework. The Proof of Concept relies on ng-fhir-sample (https://github.com/ahdis/ng-fhir-sample).
